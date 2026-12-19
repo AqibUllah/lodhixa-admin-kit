@@ -11,7 +11,7 @@ beforeEach(function () {
 });
 
 test('the admin login page renders', function () {
-    $this->get('/admin/login')
+    $this->get('/login')
         ->assertOk()
         ->assertSee('Sign in');
 });
@@ -87,15 +87,15 @@ test('users without panel access cannot sign in', function () {
 });
 
 test('guests are redirected from protected admin routes', function () {
-    $this->get('/admin')->assertRedirect('/admin/login');
-    $this->get('/admin/users')->assertRedirect('/admin/login');
+    $this->get('/')->assertRedirect('/login');
+    $this->get('/users')->assertRedirect('/login');
 });
 
 test('authenticated users can log out', function () {
     $user = createUserWithRole('User');
 
     $this->actingAs($user)
-        ->post('/admin/logout')
+        ->post('/logout')
         ->assertRedirect();
 
     $this->assertGuest();

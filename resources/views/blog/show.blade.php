@@ -15,7 +15,7 @@
             <a href="{{ route('blog.index') }}" class="text-lg font-semibold tracking-tight">
                 {{ \App\Support\Adminkit::name() }} Blog
             </a>
-            <a href="{{ url('/admin') }}" class="text-sm font-medium text-gray-600 hover:text-gray-950">
+            <a href="{{ url('/') }}" class="text-sm font-medium text-gray-600 hover:text-gray-950">
                 Admin panel
             </a>
         </div>

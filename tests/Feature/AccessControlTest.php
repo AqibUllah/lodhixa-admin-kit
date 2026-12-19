@@ -12,7 +12,7 @@ test('a super admin can view the dashboard', function () {
     $admin = createSuperAdmin();
 
     $this->actingAs($admin)
-        ->get('/admin')
+        ->get('/')
         ->assertOk();
 });
 
@@ -23,8 +23,8 @@ test('the dashboard requires dashboard view permission', function () {
     // Remove the dashboard permission from Editor to confirm explicit checks.
     Role::findByName('Editor', 'web')->revokePermissionTo('dashboard.view');
 
-    $this->actingAs($authorized)->get('/admin')->assertOk();
-    $this->actingAs($unauthorized)->get('/admin')->assertForbidden();
+    $this->actingAs($authorized)->get('/')->assertOk();
+    $this->actingAs($unauthorized)->get('/')->assertForbidden();
 });
 
 test('permission checks control access to resources', function () {

@@ -92,7 +92,7 @@ Start the development server:
 composer run dev
 ```
 
-Visit `/admin` and sign in with your administrator account.
+Visit `/` and sign in with your administrator account. The admin panel is served from the root URL; the example public blog lives at `/blog`.
 
 ### Manual installation
 

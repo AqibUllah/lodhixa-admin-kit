@@ -17,7 +17,7 @@ class StatsOverview extends StatsOverviewWidget
 
     protected ?string $pollingInterval = null;
 
-    protected int | array | null $columns = 5;
+    protected int|array|null $columns = 5;
 
     public static function canView(): bool
     {

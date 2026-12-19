@@ -29,7 +29,7 @@ class AdminPanelProvider extends PanelProvider
     {
         return $panel
             ->default()
-            ->id('/')
+            ->id('admin')
             ->path('/')
             ->viteTheme('resources/css/filament/admin/theme.css')
             ->login(Login::class)
